@@ -106,9 +106,7 @@ Open the local frontend URL displayed in your terminal.
 - Role-based authorization.
 - SQLite database constraints.
 
-## 🚀 Project Status
-
-Core application features have been implemented, including customer, agent, and administrator workflows.
+## 🚀 TRY HERE:https://supportdesk-customer-support-portal-1.onrender.com
 
 ## 👩‍💻 Built With
 
